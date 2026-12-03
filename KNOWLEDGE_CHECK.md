@@ -14,4 +14,6 @@ Name the Lambda function from your screenshot. Why did Chalice create this funct
 
 **Your answer:**
 
-...
+The Lambda function is book-analyzer-dev. Chalice created this function instead of book-analyzer-dev-analyze_new_book
+because book-analyzer-dev-analyze_new_book is the function that handles the analyzing and storing of new books.
+Book-analyzer-dev is the function that serves HTTP API read requests for book data (hence the GET methods).
